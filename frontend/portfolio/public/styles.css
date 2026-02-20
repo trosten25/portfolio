@@ -1,0 +1,1030 @@
+a {
+  text-decoration: none;
+
+  
+}
+body{
+    background-color:#471396;
+}
+
+.center{
+    text-align :center;
+
+}
+
+.heading nav{
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 10rem;
+    align-items: space-evenly;
+    background-color: #471396;
+    color:white;
+    padding:1.5rem;
+    font-size: 20px;   
+    
+}
+
+nav h3{
+    font-weight: lighter;
+}
+nav h3:hover,
+nav h3.active{
+    border-bottom: 2px solid #FFCC00;
+}
+
+.circle {
+    z-index:-1;
+    width: 70vh;
+    height: 70vh;
+    background-color: #090040; 
+    border-radius: 50%;
+       
+}
+/* .circle img{
+    position: relative;
+   
+    align-self: center;
+} */
+
+#home{
+  height: 100vh;
+  position: relative;
+}
+
+#about{
+  height: 100vh;
+  
+}
+#contact{
+  height: 100vh;
+  
+}
+
+#project{
+  height: 100vh;
+  
+}
+
+
+
+
+
+.rect {
+     width: 20vw; 
+     height: 2vh;  
+     background-color: #FFCC00; 
+  
+}
+
+.left-design {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 20vw;              /* narrow box to auto-wrap text */
+  padding: 2rem;
+ 
+}
+
+.left-design h3 {
+  text-align :center;
+  white-space: normal;     /* let the text wrap automatically */
+  word-break: break-word;  /* break long words if needed */
+  line-height: 1.5;
+  font-weight: normal;
+  margin-top: 1rem;
+  font-size:1.5rem;
+  color:white;
+}
+
+.left-design h1{
+    color:rgb(255, 255, 255);
+    font-size:2.4rem;
+}
+
+.right-design{
+     display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 20vw;              /* narrow box to auto-wrap text */
+  padding: 2rem;
+}
+
+.right-design a{
+    color:#FFCC00;
+    font-size: 1.3rem;
+}
+
+.right-design h3{
+    color:white;
+    font-size: 1.3rem;
+}
+
+.right-design-header{
+    font-weight: normal;
+    font-size:1.3rem;
+}
+
+.home-div{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+.about-text{
+    display: flex;
+    flex-direction: column;
+    gap:3rem;
+    align-items: center;
+}
+
+.intro{
+    width:35vw;
+}
+.intro h3 {
+  text-align :center;
+  white-space: normal;     /* let the text wrap automatically */
+  word-break: break-word;  /* break long words if needed */
+  line-height: 1.5;
+  font-weight: normal;
+  margin-top: 1rem;
+  font-size:1.5rem;
+  color:white;
+}
+
+
+.experienced{
+    width:35vw;
+}
+
+.experienced h3  {
+  text-align :center;
+  white-space: normal;     /* let the text wrap automatically */
+  word-break: break-word;  /* break long words if needed */
+  line-height: 1.5;
+  font-weight: normal;
+  margin-top: 1rem;
+  font-size:1.5rem;
+  color:white;
+}
+
+.experienced h1  {
+  text-align :center;
+  white-space: normal;     /* let the text wrap automatically */
+  word-break: break-word;  /* break long words if needed */
+  line-height: 1.5;
+  font-weight: normal;
+  margin-top: 1rem;
+  font-size:2.7rem;
+  color:white;
+}
+
+/* .image{
+    position: fixed;
+    bottom: 0;
+    align-self: center;
+  
+} */
+
+.about-container{
+    height:100vh;
+    display: flex;
+}
+
+
+
+.image{
+    grid-column-start: 1;
+    grid-column-end:2;
+
+
+}
+
+.about-text{
+    grid-column-start: 3;
+    grid-column-end:4;
+
+}
+
+
+/* Projects Page CSS */
+
+.project-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+    justify-content: center;
+    margin-top: 32px;
+}
+
+.project-container {
+    flex: 0 1 calc(33.333% - 32px);
+    display: flex;
+    justify-content: center;
+    margin-bottom: 32px;
+}
+
+.project-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    padding: 24px 20px 20px 20px;
+    margin: 16px;
+    max-width: 340px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.project-card:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.16);
+}
+
+.project-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 16px;
+}
+
+.project-title {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin: 8px 0 6px 0;
+    color: #22223b;
+    text-align: center;
+}
+
+.project-description {
+    font-size: 1rem;
+    color: #4a4e69;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.project-link {
+    display: inline-block;
+    padding: 8px 20px;
+    background: #5f6fff;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s;
+    box-shadow: 0 2px 8px rgba(95,111,255,0.08);
+}
+
+.project-link:hover {
+    background: #22223b;
+}
+
+/* ABOUT PAGE: split left / center / right; left & right inner content take half of their side */
+.about-section {
+  padding: 2.2rem 0;
+}
+
+/* container: left | center | right */
+.about-container {
+  display: grid;
+  grid-template-columns: minmax(280px, 1fr) 520px minmax(280px, 1fr);
+  gap: 2rem;
+  align-items: center;
+  justify-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.6rem;
+  position: relative;
+  z-index: 12;
+}
+
+/* side columns (left / right) */
+.about-side {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.4rem;
+}
+
+/* inner area that should take "half" of the side area */
+.about-side-inner {
+  width: 100%;
+  max-width: 52%; /* this makes inner content occupy ~half of the side column */
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.1rem;
+  margin: 0 auto;
+  align-items: center;    /* center items horizontally inside the half */
+  justify-content: center; /* center items vertically inside the half */
+  text-align: center;
+}
+
+/* stronger centering and spacing for left-side content visually pulled right */
+.left-side .about-side-inner {
+  align-items: flex-end;
+  text-align: right;
+  padding-right: 1.6rem;
+}
+
+/* stronger centering and spacing for right-side content visually pulled left */
+.right-side .about-side-inner {
+  align-items: flex-start;
+  text-align: left;
+  padding-left: 1.6rem;
+}
+
+/* subtle glass panel for inner blocks if you want stronger separation */
+.about-side-inner.glass {
+  background: rgba(255,255,255,0.02);
+  border-radius: 10px;
+  padding: 1.2rem;
+}
+
+/* center image area */
+.about-center {
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  z-index: 6;
+  pointer-events: none;
+}
+
+/* about image styling (responsive) */
+.about-image {
+  width: 100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.about-image-img {
+  width: 100%;
+  max-width: 480px;
+  height: auto;
+  display:block;
+  user-select:none;
+  -webkit-user-drag: none;
+  box-shadow: 0 12px 40px rgba(7,6,23,0.35);
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* ensure children inside LeftAbout / RightAbout get spacing when using plain markup */
+.left-design > * ,
+.right-design > * ,
+.about-side-inner > * {
+  margin: 0.4rem 0;
+  padding: 0;
+}
+
+/* a little breathing room for headings / paragraphs inside */
+.left-design h1, .right-design h1, .about-side-inner h1 {
+  margin-bottom: 0.4rem;
+}
+.left-design p, .right-design p, .about-side-inner p {
+  margin-bottom: 0.6rem;
+  line-height: 1.55;
+  color: rgba(255,255,255,0.9);
+}
+
+/* Responsive: stack on small screens and make half-width inner full width */
+@media (max-width: 920px) {
+  .about-container {
+    grid-template-columns: 1fr;
+    padding: 1rem;
+    gap: 1rem;
+  }
+  .about-side-inner {
+    max-width: 92%;
+    text-align: center;
+    align-items: center;
+    padding: 1rem;
+  }
+  .left-side .about-side-inner,
+  .right-side .about-side-inner {
+    align-items: center;
+    text-align: center;
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .about-image-img { max-width: 360px; }
+}
+
+/* Vibrant interactive background + UI refresh
+   - Animated gradient background
+   - Floating/blurred shapes for depth
+   - Glassmorphism panels for cards/containers
+   - Enhanced nav / buttons / project card interactivity
+   - Preserves and upgrades existing classes
+*/
+
+/* Theme variables */
+:root{
+  --accent: #FFCC00;
+  --font-white: #FFFFFF;
+  --bg-start: #471396; /* original base preserved as fallback */
+  --bg1: #7b2ff7;
+  --bg2: #ee5170;
+  --glass-bg: rgba(255,255,255,0.06);
+  --glass-border: rgba(255,255,255,0.14);
+  --glass-highlight: rgba(255,255,255,0.06);
+  --card-shadow: 0 8px 30px rgba(7,6,23,0.45);
+  --neon: rgba(111, 111, 255, 0.22);
+}
+
+/* Page background: animated gradient */
+body{
+  margin:0;
+  min-height:100vh;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(120deg,var(--bg1),var(--bg2));
+  background-size: 400% 400%;
+  animation: gradientShift 12s ease infinite;
+  color: var(--font-white);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  overflow-x:hidden;
+}
+
+/* Animated gradient keyframes */
+@keyframes gradientShift{
+  0%{ background-position:0% 50%;}
+  50%{ background-position:100% 50%;}
+  100%{ background-position:0% 50%;}
+}
+
+/* Interactive background wrapper (apply to app root or page root) */
+.interactive-bg{
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+}
+
+/* Large blurred floating shapes for depth */
+.interactive-bg::before,
+.interactive-bg::after{
+  content: "";
+  position: absolute;
+  filter: blur(70px) saturate(120%);
+  opacity: 0.7;
+  pointer-events: none;
+  transform: translateZ(0);
+}
+
+/* warm shape */
+.interactive-bg::before{
+  width: 60vmax;
+  height: 60vmax;
+  left: -15vmax;
+  top: -20vmax;
+  background: radial-gradient(circle at 30% 30%, rgba(255,160,122,0.18), transparent 30%),
+              radial-gradient(circle at 70% 70%, rgba(255,255,255,0.04), transparent 35%);
+  transform: rotate(15deg);
+  animation: floatSlow 10s ease-in-out infinite;
+}
+
+/* cool shape */
+.interactive-bg::after{
+  width: 50vmax;
+  height: 50vmax;
+  right: -12vmax;
+  bottom: -18vmax;
+  background: radial-gradient(circle at 50% 40%, rgba(120,70,255,0.16), transparent 30%),
+              linear-gradient(135deg, rgba(255,255,255,0.02), transparent 40%);
+  transform: rotate(-10deg);
+  animation: floatSlow 14s ease-in-out infinite reverse;
+}
+
+@keyframes floatSlow{
+  0%{ transform: translateY(0) rotate(0deg); }
+  50%{ transform: translateY(-4vh) rotate(2deg); }
+  100%{ transform: translateY(0) rotate(0deg); }
+}
+
+/* Optional small floating accent shapes you can place as <div class="bg-shape shape-1"> */
+.bg-shape{
+  position:absolute;
+  width: 8rem;
+  height: 8rem;
+  border-radius: 22%;
+  filter: blur(22px);
+  opacity: 0.65;
+  pointer-events: none;
+  transform: translateZ(0);
+  transition: transform .6s ease;
+}
+.bg-shape.shape-1{ left:6%; top:22%; background: linear-gradient(135deg,#ffd16655,#ff7b7b55);}
+.bg-shape.shape-2{ right:8%; top:8%; background: linear-gradient(135deg,#7b2ff755,#6ee7ff33);}
+.bg-shape.shape-3{ left:18%; bottom:8%; background: linear-gradient(135deg,#9b5cff55,#ffd16633);}
+
+/* subtle hover tilt for shapes if user moves mouse (JS optional) */
+.bg-shape:hover{ transform: scale(1.04) translateY(-6px); }
+
+/* Central container / layout improvements */
+.center{
+  text-align:center;
+}
+
+/* Header / nav refinements */
+.heading nav{
+  display:flex;
+  flex-direction:row;
+  justify-content:flex-start;
+  gap: 4rem;
+  align-items:center;
+  background: transparent;
+  color: var(--font-white);
+  padding:1.5rem 2rem;
+  font-size:20px;
+  position:relative;
+  z-index: 20;
+}
+
+nav h3{
+  font-weight: 500;
+  color: rgba(255,255,255,0.95);
+  transition: all .22s ease;
+  position:relative;
+}
+nav h3:hover,
+nav h3.active{
+  color: var(--accent);
+}
+nav h3::after{
+  content:"";
+  height:3px;
+  width:0%;
+  left:0;
+  bottom:-6px;
+  background: linear-gradient(90deg,var(--accent),#ffd166);
+  position:absolute;
+  transition: width .26s ease;
+  border-radius:3px;
+}
+nav h3:hover::after,
+nav h3.active::after{ width:100%; }
+
+/* Neon rect accent */
+.rect {
+  width: 20vw;
+  height: 2vh;
+  background: linear-gradient(90deg, rgba(255,204,0,0.95), rgba(255,170,50,0.85));
+  box-shadow: 0 6px 22px rgba(255,204,0,0.15), 0 0 40px rgba(255,204,0,0.06) inset;
+  border-radius: 6px;
+}
+
+/* Left / right designs: keep layout but improve responsiveness */
+.left-design, .right-design{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  padding:2rem;
+  gap:0.6rem;
+}
+
+/* Typography adjustments */
+.left-design h3,
+.intro h3,
+.experienced h3{
+  color: rgba(255,255,255,0.94);
+  font-size: 1.15rem;
+  line-height:1.6;
+  margin:0.25rem 0;
+}
+
+/* headings */
+.left-design h1,
+.experienced h1{
+  color: var(--font-white);
+  font-size: clamp(1.7rem, 2.4vw, 2.6rem);
+  margin:0.25rem 0;
+}
+
+/* Links */
+.right-design a{
+  color: var(--accent);
+  font-size: 1.1rem;
+  transition: color .18s ease, transform .18s ease;
+}
+.right-design a:hover{ color:#fff; transform: translateY(-3px); }
+
+/* Keep .home-div and others but improve spacing */
+.home-div{
+  display:flex;
+  gap: 2.6rem;
+  flex-wrap:wrap;
+  justify-content:center;
+  align-items:flex-start;
+}
+
+/* About container now responsive and with glass card feel */
+.about-container{
+  min-height:75vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* simpler responsive layout */
+  gap: 2rem;
+  align-items: center;
+  max-width: 1100px;
+  margin: 2.2rem auto;
+  padding: 1.6rem;
+  z-index: 10;
+}
+
+/* apply glass effect by adding class "glass" to containers you want (see notes below) */
+.glass{
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: var(--card-shadow), 0 1px 0 rgba(255,255,255,0.02) inset;
+  backdrop-filter: blur(6px) saturate(1.05);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.glass:hover{
+  transform: translateY(-6px);
+  box-shadow: 0 18px 50px rgba(2,6,23,0.45), 0 2px 6px rgba(0,0,0,0.12);
+}
+
+/* Image and about-text positions (responsive) */
+.image{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding: 1rem;
+}
+.about-text{
+  display:flex;
+  flex-direction:column;
+  gap:1.4rem;
+  padding: 1rem;
+}
+
+/* make intro/expert widths responsive */
+.intro, .experienced{
+  width:100%;
+  max-width: 48rem;
+}
+
+/* Projects Page: improved card visuals */
+.project-list{
+  display:flex;
+  flex-wrap:wrap;
+  gap: 24px;
+  justify-content:center;
+  margin-top: 32px;
+  z-index: 10;
+}
+
+.project-container{
+  flex: 0 1 calc(33.333% - 24px);
+  display:flex;
+  justify-content:center;
+  margin-bottom: 28px;
+  min-width: 260px;
+}
+
+.project-card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+  border-radius: 16px;
+  padding: 22px;
+  margin: 0;
+  max-width: 360px;
+  transition: transform .22s cubic-bezier(.2,.9,.2,1), box-shadow .22s;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  border: 1px solid rgba(255,255,255,0.06);
+  box-shadow: 0 8px 30px rgba(2,6,23,0.35);
+}
+.project-card:hover{
+  transform: translateY(-10px) scale(1.02);
+  box-shadow: 0 24px 60px rgba(2,6,23,0.55), 0 4px 10px rgba(111,111,255,0.06);
+}
+
+/* project image */
+.project-image{
+  width:100%;
+  height:180px;
+  object-fit:cover;
+  border-radius:12px;
+  margin-bottom:14px;
+  transition: transform .36s ease;
+}
+.project-card:hover .project-image{ transform: scale(1.03) translateY(-4px); }
+
+/* project text */
+.project-title{
+  font-size:1.25rem;
+  font-weight:600;
+  margin:8px 0 6px 0;
+  color: #fff;
+  text-align:center;
+}
+.project-description{
+  font-size:0.98rem;
+  color: rgba(255,255,255,0.84);
+  margin-bottom:12px;
+  text-align:center;
+}
+
+/* button style */
+.project-link{
+  display:inline-block;
+  padding:8px 18px;
+  background: linear-gradient(90deg,#6f6fff,#a36bff);
+  color:#fff;
+  border-radius:10px;
+  text-decoration:none;
+  font-weight:600;
+  box-shadow: 0 8px 26px rgba(115,96,255,0.18);
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.project-link:hover{
+  transform: translateY(-4px);
+  box-shadow: 0 18px 46px rgba(115,96,255,0.26);
+}
+
+/* small utility / button classes you can add */
+.btn-primary{
+  display:inline-block;
+  padding: 10px 14px;
+  background: linear-gradient(90deg,#ffd166,#ff7b7b);
+  color:#0b0b1a;
+  border-radius: 10px;
+  font-weight:700;
+  text-decoration:none;
+  transition: transform .12s ease;
+}
+.btn-primary:hover{ transform: translateY(-3px); }
+
+/* subtle pulse accent for hire / CTA */
+.pulse{
+  position:relative;
+}
+.pulse::after{
+  content:"";
+  position:absolute;
+  left:50%; top:50%;
+  transform:translate(-50%,-50%);
+  width:100%;
+  height:100%;
+  border-radius: 12px;
+  box-shadow: 0 0 0 0 rgba(255,204,0,0.25);
+  animation: pulseRing 2.6s infinite;
+  opacity:0.65;
+}
+@keyframes pulseRing{
+  0%{ box-shadow: 0 0 0 0 rgba(255,204,0,0.18); }
+  70%{ box-shadow: 0 0 0 24px rgba(255,204,0,0.02); opacity:0;}
+  100%{ box-shadow: 0 0 0 0 rgba(255,204,0,0); opacity:0;}
+}
+
+/* responsive adjustments */
+@media (max-width:900px){
+  .about-container{ grid-template-columns:1fr; padding:1rem; gap:1rem; }
+  .heading nav{ gap:1.6rem; padding:1rem; font-size:18px; }
+  .project-container{ flex:0 1 calc(50% - 20px); }
+}
+
+@media (max-width:520px){
+  .project-container{ flex: 0 1 100%; }
+  .heading nav{ font-size:16px; gap:1rem; padding: 0.8rem 1rem; }
+}
+
+/* preserve earlier classes that were commented or used */
+.circle{position: relative; z-index:-1; width:70vh; height:70vh; background-color:#090040; border-radius:50%; }
+.circle img{ position: fixed; bottom:0; left:50%;transform: translateX(-50%); width:70vh; height:auto; }
+/* End of file */
+
+
+
+
+.about-box{
+  margin-top: 8rem;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.about-text h3{
+  margin-top: -1rem;
+  font-size: 1.8rem ;
+}
+
+
+
+/* get in touch form */
+/* Get in touch form — floating inputs, translucent / non-solid styling */
+
+.form-card {
+  width: 100%;
+  max-width: 760px;
+  margin: 2rem auto;
+  padding: 1.25rem;
+  box-sizing: border-box;
+  border-radius: 14px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));
+  border: 1px solid rgba(255,255,255,0.10); /* slightly stronger border */
+  box-shadow: 0 14px 44px rgba(2,6,23,0.38);
+  backdrop-filter: blur(6px) saturate(1.05);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  color: var(--font-white);
+  z-index: 15;
+}
+
+/* Title */
+.form-title {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--font-white);
+  padding: 0.2rem 0.4rem;
+}
+
+/* Two-column grid for top inputs */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.9rem;
+  width: 100%;
+}
+
+/* Individual form field wrapper */
+.form-field {
+  position: relative;
+  display: block;
+  min-height: 54px;
+  box-sizing: border-box;
+}
+
+/* Full width textarea wrapper */
+.form-field--full {
+  grid-column: 1 / -1;
+}
+
+/* Inputs & textarea: transparent look, but stronger borders */
+.floating-input {
+  width: 100%;
+  background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));
+  border: 1.5px solid rgba(255,255,255,0.12); /* more visible */
+  padding: 16px 12px 10px 12px;
+  border-radius: 10px;
+  color: var(--font-white);
+  font-size: 0.98rem;
+  outline: none;
+  transition: border-color .16s ease, box-shadow .16s ease, transform .12s ease;
+  box-shadow: inset 0 -1px 0 rgba(255,255,255,0.02);
+}
+
+/* textarea slightly taller */
+.floating-textarea {
+  min-height: 140px;
+  padding-top: 18px;
+  resize: vertical;
+}
+
+/* floating label style */
+.floating-label {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  pointer-events: none;
+  color: rgba(255,255,255,0.66);
+  font-size: 0.95rem;
+  transition: transform .18s ease, top .18s ease, font-size .18s ease, color .18s ease, opacity .16s ease;
+  padding: 0 6px;
+}
+
+/* When input has value or focus, move label up (keeps placement) */
+.floating-input:focus + .floating-label,
+.floating-textarea:focus + .floating-label,
+.floating-input:not(:placeholder-shown) + .floating-label,
+.floating-textarea:not(:placeholder-shown) + .floating-label {
+  top: 8px;
+  transform: translateY(0);
+  font-size: 0.78rem;
+  color: var(--accent);
+}
+
+/* NEW: hide the floating label text once the user starts typing
+   (input/textarea has content => :not(:placeholder-shown)) */
+.floating-input:not(:placeholder-shown) + .floating-label,
+.floating-textarea:not(:placeholder-shown) + .floating-label {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  pointer-events: none;
+}
+
+/* Keep the label visible when the field is focused (until typing starts) */
+.floating-input:focus + .floating-label,
+.floating-textarea:focus + .floating-label {
+  opacity: 1;
+  visibility: visible;
+  top: 8px;
+  transform: translateY(0);
+  color: var(--accent);
+}
+
+/* Input focus state */
+.floating-input:focus,
+.floating-textarea:focus {
+  border-color: rgba(111,111,255,0.95); /* vivid focus */
+  box-shadow: 0 10px 36px rgba(111,111,255,0.08);
+}
+
+/* Hide floating label when field has content (JS sets .filled on the .form-field wrapper) */
+.form-card .form-field.filled .floating-label {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition: opacity .12s ease, transform .12s ease, visibility .12s;
+  pointer-events: none;
+}
+
+/* Ensure label is visible when user focuses an empty field */
+.form-card .form-field:focus-within .floating-label {
+  opacity: 1;
+  visibility: visible;
+  top: 8px;
+  transform: translateY(0);
+  color: var(--accent);
+}
+
+/* placeholder visible initially but disappears on input or focus */
+.floating-input::placeholder,
+.floating-textarea::placeholder {
+  color: rgba(255,255,255,0.42);
+  transition: color .12s ease, opacity .12s ease;
+}
+
+/* hide placeholder once user types or on focus */
+.floating-input:not(:placeholder-shown)::placeholder,
+.floating-textarea:not(:placeholder-shown)::placeholder,
+.floating-input:focus::placeholder,
+.floating-textarea:focus::placeholder {
+  color: transparent;
+  opacity: 0;
+}
+
+/* Form actions */
+.form-actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  justify-content: center; /* centered submit */
+  margin-top: 0.6rem;
+}
+
+/* status text centered under form */
+.form-status {
+  color: rgba(255,255,255,0.95);
+  font-size: 0.95rem;
+  text-align: center;
+  margin-top: 0.6rem;
+  min-height: 1.1rem;
+}
+
+/* submit button adjustments to match center layout */
+.form-submit {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 12px 34px rgba(115,96,255,0.14);
+  background: linear-gradient(90deg,#ffd166,#ff7b7b);
+}
+
+/* Responsive: keep button full width on small screens */
+@media (max-width: 880px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .form-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  .form-submit {
+    width: 100%;
+    max-width: 360px;
+  }
+}
+
+/* small accessibility tweak for focus-visible */
+.floating-input:focus-visible,
+.floating-textarea:focus-visible {
+  outline: 2px solid rgba(111,111,255,0.12);
+  outline-offset: 2px;
+}

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Content Submission Form</title>
+<link rel="stylesheet" href="/assets/files/style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Submit Your Content</h1>
+    <form action="/submit" method="post" enctype="multipart/form-data">
+      
+      <!-- Title -->
+      <label for="title">Title</label>
+      <input type="text" id="title" name="title" placeholder="Enter title" required>
+      
+      <!-- Description -->
+      <label for="description">Description</label>
+      <textarea id="description" name="description" placeholder="Enter description" rows="5" required></textarea>
+      
+      <!-- Link -->
+      <label for="link">Reference Link</label>
+      <input type="url" id="link" name="link" placeholder="https://example.com" required>
+      
+      <!-- Image Upload -->
+      <label for="image">Upload Image</label>
+      <input type="file" id="image" name="image" accept="image/*" required>
+      
+      <!-- Submit -->
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+</body>
+</html>
